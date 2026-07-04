@@ -1,0 +1,6 @@
+{
+  "name": "SOHO Salon & Spa - Johar",
+  "description": "Premium luxury beauty salon and spa in Gulistan-e-Johar, Karachi. Offering haircuts, styling, coloring, facials, bridal makeup, and rejuvenating spa therapies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

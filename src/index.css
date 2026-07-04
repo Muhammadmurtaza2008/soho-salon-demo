@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Georgia", "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Tones palette definitions */
+  /* Canvas / Primary Background */
+  --color-stone-950: #FBF9F6; 
+  /* Secondary Background / Card panels */
+  --color-stone-900: #F4EFEA; 
+  /* Soft borders / Dividers */
+  --color-stone-850: #ECE5DD; 
+  /* Even softer borders / Dividing lines */
+  --color-stone-800: #E3D9CE; 
+
+  /* Primary dark typography colors (Deep Espresso Charcoal) */
+  --color-stone-100: #2C2520; /* Deep charcoal warm brown */
+  --color-stone-200: #3D352F; /* Medium dark slate brown */
+  --color-stone-300: #4E453E; /* Muted slate brown text */
+  --color-stone-400: #645A52; /* Soft body text */
+  --color-stone-500: #7B7067; /* Subdued captions / secondary meta text */
+  --color-stone-600: #93877E; /* Border accent or light text */
+  --color-stone-700: #AB9F95; /* Muted decorative text */
+
+  /* Primary Accent: Earthy warm brown / ochre gold (#8B735B) */
+  --color-amber-500: #8B735B; /* Main accent brand color */
+  --color-amber-400: #A28B75; /* Lighter warm brown highlight */
+  --color-amber-600: #745F4B; /* Deep earth brown */
+  --color-amber-700: #5E4C3C; /* Darker warm earth */
+  --color-amber-900: rgba(139, 115, 91, 0.25); /* Transparent earthy divider */
+  --color-amber-950: #F4EFEA; /* Panel light tint background */
+
+  /* Secondary Accent: Natural Sage Green (#7B8C7E) */
+  --color-emerald-400: #8FA293; /* Lighter Sage */
+  --color-emerald-500: #7B8C7E; /* Sage Green */
+  --color-emerald-600: #687A6C; /* Deep Sage Green */
+  --color-emerald-950: #F0EDE9; /* Sage-tinted soft panel background */
+}
+
+/* Custom background animations & smooth transitions */
+body {
+  background-color: var(--color-stone-950);
+  color: var(--color-stone-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Ensure all selections and headings match our gorgeous editorial feel */
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
+
